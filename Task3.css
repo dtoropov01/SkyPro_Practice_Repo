@@ -1,0 +1,69 @@
+body {
+    font-size: 24px;
+}
+.green {
+    color: green;
+}
+.red {
+    color: red;
+}
+.blue {
+    color: blue;
+}
+li.green {
+    color: green;
+}
+li.red {
+    color: red;
+}
+li.blue {
+    color: blue;
+}
+ul ol li.red {
+    color: red;
+}
+ul ol li.green {
+    color: green;
+}
+ul ol li.blue {
+    color: blue;
+}
+.italic {
+    font-style: italic;
+}
+.bold {
+    font-weight: bold;
+}
+
+/*
+1.
+.green {
+    color: blue;
+}
+Меняем blue на green
+
+2.
+.red {
+    color: green;
+}
+Меняем green на red
+
+3. 
+.blue {
+    color: red;
+}
+Меняем red на blue
+
+4-9.
+Меняем цвет на прописанный в классе
+
+10.
+p.italic {
+    font-weight: italic;
+}
+
+p.bold {
+    font-style: bold;
+}
+Меняем weight и style местами
+*/

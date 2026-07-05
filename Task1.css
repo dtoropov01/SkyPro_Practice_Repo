@@ -1,0 +1,15 @@
+body {
+    font-size: 24px;
+}
+.text-bold {
+    font-weight: bold;
+}
+
+.text-italic {
+    font-style: italic;
+}
+
+.text-bold-italic {
+    font-weight: bold;
+    font-style: italic;
+}

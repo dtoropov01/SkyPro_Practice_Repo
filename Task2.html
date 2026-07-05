@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Задание №2</title>
+    <link rel="stylesheet" href="Task2.css">
+</head>
+<body>
+<a href="task_main.html">Вернуться к списку заданий</a>
+<p class="red">Это красный текст</p>
+<p class="red">Это тоже красный текст</p>
+<p class="bold">Это полужирный текст</p>
+<p class="bold">Это тоже полужирный текст</p>
+<p>Все элементы следующего списка (включая подсписок) имеют разные цвета и ни один из них не чёрный:</p>
+<ul>
+    <li class="green">Элемент списка</li>
+        <ol>
+            <li class="blue">Первый элемент подсписка</li>
+            <li class="red">Второй элемент подсписка</li>
+        </ol>
+    <li class="green">Ещё один элемент списка</li>
+</ul>
+<p><span class="xxsmall">В</span> <span class="xsmall">этом</span>
+    <b class="medium">абзаце</b> <span class="xlarge">все</span> <span class="large">слова</span>
+    <span class="small">разного</span> <span class="xxlarge">размера</span></p>
+</body>
+</html>
+
+<!-- 
+1.
+<p class="green">Это красный текст</p>
+Меняем green на red
+
+2.
+<p class="red" style="color:green">Это тоже красный текст</p>
+Убираем style="color:green"
+
+3.
+<p class="italic">Это полужирный текст</p>
+Меняем italic на bold
+
+4.
+<p class="bold">Это <i>тоже полужирный</i> текст</p>
+Убираем тег <i> 
+
+5.
+<li color="green">Элемент списка</li>
+Меняем color="green" на class="green"
+
+6.
+<li color="red">Первый элемент подсписка</li>
+Сделаем оба элемента подсписка синими, добавив класс blue к обоим элементам и прописав в CSS цвет для этого класса
+
+7.
+<li style="color:green">Ещё один элемент списка</li>
+Используем созданный стиль css
+
+8.
+<p><span class="xxsmall">В</span> <span font-size="xsmall">этом</span>
+    <b class="medium">абзаце</b> <span class="xlarge">все</span> <span large>слова</span>
+    <span font="size=small">разного</span> <span size="xxlarge">размера</span></p>
+Исправим размеры шрифта, прописав везде class 
+-->
